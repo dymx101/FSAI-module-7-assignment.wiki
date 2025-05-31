@@ -12,7 +12,6 @@
 - SSR generates the full HTML for each page on the server
 - When a user requests a page, they receive fully rendered HTML content
 - The server processes the request, fetches data, and sends complete HTML to the browser
-- Popular implementations include Next.js, Nuxt.js, and traditional server frameworks
 
 ## b) Difference between CSR and SSR with advantages
 
